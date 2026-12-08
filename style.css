@@ -1,0 +1,15 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+.hall-slide {
+    height: 500px; background-size: cover; background-position: center;
+    position: relative; display: flex; align-items: flex-end;
+}
+.hall-overlay {
+    width: 100%; padding: 3rem; color: white;
+    background: linear-gradient(transparent, rgba(0,0,0,0.85));
+    border-radius: 0 0 20px 20px;
+}
+.form-control:focus, .form-select:focus { border-color: #ffc107; box-shadow: 0 0 0 0.25rem rgba(255,193,7,.25); }
+.btn-warning { background-color: #ffc107; border: none; color: #212529; }
+.btn-warning:hover { background-color: #ffca2c; transform: translateY(-2px); transition: 0.2s; }
+.card { transition: transform 0.2s ease; }
+.card:hover { transform: translateY(-3px); }
